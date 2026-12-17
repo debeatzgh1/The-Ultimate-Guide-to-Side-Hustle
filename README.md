@@ -448,8 +448,8 @@
     </div>
   </div>
   <div class='dd-right'>
-    <a class='dd-join-btn' href='https://github.com/debeatzgh1/Debeatzgh-Collaborators-Hub/discussions/15' target='_blank'>
-      <i class='fas fa-users'></i> <span class='dd-btn-text'>Contact support</span>
+    <a class='dd-join-btn' href='https://debeatzgh1.github.io/Side-hustle-starter-kit-/' target='_blank'>
+      <i class='fas fa-users'></i> <span class='dd-btn-text'>Explore</span>
     </a>
   </div>
 </div>
